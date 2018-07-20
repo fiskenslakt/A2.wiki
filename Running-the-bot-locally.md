@@ -9,7 +9,7 @@ First you need to create your own bot on Discord itself, which will run A2's cod
 4. Create your own Discord server using the Discord application.
 5. Follow [this short guide](https://github.com/jagrosh/MusicBot/wiki/Adding-Your-Bot-To-Your-Server) to add the bot to your own server.
 
-### Configuring your workspace after creating a Discord bot.
+### Configuring and running the bot on your server.
 1. Navigate to the directory containing the files cloned from the [A2 repository](https://github.com/fiskenslakt/A2).
 The folder structure should look like this:
 ```
