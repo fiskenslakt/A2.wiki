@@ -1,0 +1,1 @@
+_Note: If you're not using either some linux distro, Windows 10, or MacOS, you're on your own._
