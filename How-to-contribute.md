@@ -11,14 +11,14 @@ If you think you've encountered some sort of issue but don't want (or think you 
 
 ### Creating a pull request
 
-If you want to add a feature, or fix a bug or anything else directly, you can create a pull request. What this means is to have your own copy of the repository (called a fork), and make changes to it. Once you've made your changes and you're happy with them, you can go back to the original repository and click the `New pull request` button. More information here <https://help.github.com/articles/creating-a-pull-request-from-a-fork/>.
+If you want to add a feature, or fix a bug or anything else directly, you can create a pull request. What this means is to have your own copy of the repository (called a fork), and make changes to it. Once you've made your changes and you're happy with them, you can go back to the original repository and click the **New pull request** button. More information here <https://help.github.com/articles/creating-a-pull-request-from-a-fork/>.
 
 
 ***
 
 ## Forking the repo
 
-If you've decided to do the second option, you'll want to fork the repo. You can do that by pressing the `Fork` button on the top right. This will create a copy of the repo on your github account, and it will live alongside your other personal repositories.
+If you've decided to do the second option, you'll want to fork the repo. You can do that by pressing the **Fork** button on the top right. This will create a copy of the repo on your github account, and it will live alongside your other personal repositories.
 
 ### Testing your changes
 
