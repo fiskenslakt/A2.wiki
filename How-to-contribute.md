@@ -27,6 +27,7 @@ Unless you're really confident with the disco-py library, you'll likely want to 
 1. Have a linux environment set up with python3.5 and pip3 installed (Don't worry windows and MacOS users)
 1. Fork the repo
 1. Install and setup virtualenv
+1. Clone your fork
 1. Create your own discord server
 1. Create a bot user account
 1. Install disco-py and setup a config file with your bot token in it
