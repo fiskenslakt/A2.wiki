@@ -34,5 +34,3 @@ Unless you're really confident with the disco-py library, you'll likely want to 
 This may seem daunting at first, but you only have to do it once, and then you're set to make as many contributions as you please.
 
 If you're not currently using some distribution of linux but rather Windows or MacOS instead, you're not out of luck. Getting your environment setup will just require a few extra steps.
-
-_Note: If you're not using either some linux distro, Windows 10, or MacOS, you're on your own._
