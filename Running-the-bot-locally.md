@@ -42,7 +42,7 @@ A2/
     ],
     "commands_require_mention": false,
     "commands_prefix": "$",
-    "commands_allow_edit": true,
+    "commands_allow_edit": true
     }
 }
 ```
