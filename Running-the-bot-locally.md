@@ -47,4 +47,4 @@ A2/
 }
 ```
 4. Modify the line `"token": "MY_TOKEN",` by substituting `MY_TOKEN` with your previously saved bot user token.
-5. Type `python -m disco.cli --config config.json` in your terminal to start up the bot.
+5. Type `python -m disco.cli --config config.json` in your terminal to start up the bot. If everything is working the bot should appear online.
