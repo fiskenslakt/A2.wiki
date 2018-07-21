@@ -36,3 +36,36 @@ _For example if I were cloning the above link I would run `git clone https://git
 
 ### Setting up the repo
 
+1. Navigate to your cloned repo: `cd A2`
+1. Add the original repo as your upstream so your fork can continue to be up to date with it:
+
+    `git remote add upstream https://github.com/fiskenslakt/A2.git`
+1. Download objects and refs from upstream:
+
+    `git fetch upstream`
+1. Update your fork with any changes that have been made to the main repo:
+
+    `git pull upstream master`
+
+Note: The command in step 4 should be repeated often to keep up to date with any changes that are made. You can run it every time before you start making your own changes to make sure you're up to date. If no changes have been made, nothing will happen, so you might as well just do it as often as possible to avoid conflicts.
+
+### Pushing your changes
+
+Note: If in step 4 above, there were changes and executing `git status` shows that your local files are ahead of your forked repo, you would also push these changes (even though you yourself didn't make them).
+
+When you add, delete, or modify any files, you have to push those local changes to your fork on github. While you should learn how to use `git` on your own from here, this is a brief overview of what you'll be doing:
+
+1. Check if your local files are ahead your fork:
+
+    `git status`
+1. If they are, stage your changes with:
+
+    `git add <file>` or `git add .` (to add everything)
+
+1. Commit your changes (Please provide a meaningful commit message: [How to write a commit message](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53))
+
+    `git commit -m "Your commit message here"`
+
+Alternatively you can combine steps 2 and 3 with the following command: `git commit -am "Your commit message"`
+
+_Note: This will stage all **modified** files and not new files you have yet to add with `git add <file>`_
