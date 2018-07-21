@@ -24,3 +24,37 @@ The next step is to create a bot user. Go [here](https://discordapp.com/develope
 Congrats! When you go back to your new server, you should see your bot has joined.
 
 _note: The bot will be offline_
+
+
+***
+
+### Setting up A2
+
+**Note: The following steps will have linux commands for examples. If you would like to do it another way, feel free.**
+
+1. Open up your WSL (or terminal, depending on what OS you're using) and navigate to the `A2/` directory.
+
+    WSL users: `cd ~/home/A2/`
+1. Inside will be another `A2/` directory, we will call this the "inner" `A2/` directory, and the parent directory the "outer" `A2/` directory. Navigate to the inner `A2/` directory which should currently only contain the `plugins/` directory.
+
+    WSL users: `cd A2/`
+    You may run `ls` afterwards to confirm you only see the `plugins/` directory.
+1. Create a file called `config.json` in the current directory (inner `A2/` directory).
+
+    WSL users: `touch config.json`
+    You may run `ls` to confirm the file was created if you want.
+1. Now open your favorite editor/IDE and open the `config.json` file we just created. Then paste in the following json code:
+
+***
+
+    {
+        "token": "YOUR BOT TOKEN HERE",
+        "bot": {
+            "plugins": [
+                "plugins.core"
+            ],
+            "commands_require_mention": false,
+            "commands_prefix": "$",
+            "commands_allow_edit": true
+        }
+    }
