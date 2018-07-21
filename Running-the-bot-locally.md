@@ -2,52 +2,25 @@
 
 **Note: You should have already set up your environment, if you have not done this, please go to the wiki page that has instructions for your specific operating system**
 
+### Create your own server
+
 First things first, you should create your own discord server. In the sidebar all the way to the left where all your servers are, scroll to the bottom and click the `+` sign to create a new server.
 
-First you need to create your own bot on Discord itself, which will run A2's code. To do this, you'll need to be logged into your Discord account on the browser and then navigate to [My Apps](https://discordapp.com/developers/applications/me).  
-1. Click the button "New App", enter any name you wish for your bot and click "Create App".
-2. Scroll down and click "Create a Bot User" and confirm.
-3. You need to keep track of the bot user token which can be shown by clicking the "click to reveal" next to the token field. Save the token (the long string of characters) somewhere.
-4. Create your own Discord server using the Discord application.
-5. Follow [this short guide](https://github.com/jagrosh/MusicBot/wiki/Adding-Your-Bot-To-Your-Server) to add the bot to your own server.
+### Create a bot user
 
-### Configuring and running the bot on your server.
-1. Navigate to the directory containing the files cloned from the [A2 repository](https://github.com/fiskenslakt/A2).
-The folder structure should look like this:
-```
-A2/
-  .git/
-  .gitignore
-  LICENSE
-  README.MD
-  A2/
-    plugins/
-      __init__.py
-      core.py
-```
-2. Inside the inner folder `A2` that contains the `plugins` folder create a new file named `config.json`.
-Like so:
-```
-A2/
-  plugins/
-    config.json
-    __init__.py
-    core.py
-```
-3. Open `config.json` and paste the following code to it.
-```
-{
-    "token": "MY_TOKEN",
-    "bot": {
-    "plugins": [
-        "plugins.core"
-    ],
-    "commands_require_mention": false,
-    "commands_prefix": "$",
-    "commands_allow_edit": true
-    }
-}
-```
-4. Modify the line `"token": "MY_TOKEN",` by substituting `MY_TOKEN` with your previously saved bot user token.
-5. Type `python -m disco.cli --config config.json` in your terminal to start up the bot. If everything is working the bot should appear online.
-6. Further reading and example command code snippets: https://b1naryth1ef.github.io/disco/
+The next step is to create a bot user. Go [here](https://discordapp.com/developers/applications/) and click **Create an application**, and then follow these steps:
+
+1. Give your bot user a name, this can be anything, even A2. Then hit **Save Changes** at the bottom right.
+
+    _note: If too many people have used a specific name, you'll have to chose something else_
+1. Navigate to the **Bot** tab in the left sidebar and then click the **Add Bot** button, and then **Yes, do it!** button to confirm.
+1. Now navigate to the **OAuth2** tab in the left sidebar.
+    
+    In the **scopes** section, check the **bot** option. Then in the newly appeared **Bot Permissions** section, check **Administrator**.
+1. Now in the **scopes** section, click the **Copy** button to the right of the URL, and then open a new tab in your browser and paste in the URL and go to it.
+1. Select your newly made server from the drop down menu.
+1. Click the **Authorize** button and then close the tab when prompted.
+
+Congrats! When you go back to your new server, you should see your bot has joined.
+
+_note: The bot will be offline_
