@@ -1,6 +1,8 @@
-# Getting the bot to run on your own Discord server for testing purposes. 
+# Run your own personal version of A2 
 
-Note: Before following this guide make sure you have GitHub installed, have successfully forked and cloned the repo, have a virtual environment active and have the required packages (namely [disco](https://github.com/b1naryth1ef/disco)) installed in your virtual environment.
+**Note: You should have already set up your environment, if you have not done this, please go to the wiki page that has instructions for your specific operating system**
+
+First things first, you should create your own discord server. In the sidebar all the way to the left where all your servers are, scroll to the bottom and click the `+` sign to create a new server.
 
 First you need to create your own bot on Discord itself, which will run A2's code. To do this, you'll need to be logged into your Discord account on the browser and then navigate to [My Apps](https://discordapp.com/developers/applications/me).  
 1. Click the button "New App", enter any name you wish for your bot and click "Create App".
