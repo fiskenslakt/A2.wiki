@@ -69,3 +69,21 @@ When you add, delete, or modify any files, you have to push those local changes 
 Alternatively you can combine steps 2 and 3 with the following command: `git commit -am "Your commit message"`
 
 _Note: This will stage all **modified** files and not new files you have yet to add with `git add <file>`_
+
+### Installing the disco library
+
+**Before doing step 1, make sure you are in the A2/ directory. If you're unsure, execute `cd ~/home/A2/`**
+
+1. First you must create your virtual environment:
+
+    `virtualenv venv`
+1. Now active your virtual environment by doing:
+
+    `source venv/bin/activate`
+
+    _Note: You'll know the previous command worked if the prompt is now prefixed with `(venv)`_
+1. Install the disco library and its dependencies:
+
+    `pip3 install -r requirements.txt`
+
+Congratualtions! Your environment has been successfully set up. Refer to **Running the bot locally** page to continue.
