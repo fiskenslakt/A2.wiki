@@ -58,3 +58,26 @@ _note: The bot will be offline_
             "commands_allow_edit": true
         }
     }
+
+***
+
+5. Now go back [here](https://discordapp.com/developers/applications/) and go to the bot user you created.
+5. Navigate to the **Bot** tab in the left sidebar and near the top you should see **TOKEN** with **Click to reveal token** underneath.
+5. Click the **Copy** button right below that to copy your bot's token, and replace the `YOUR BOT TOKEN HERE` on this line:
+
+    `"token": "YOUR BOT TOKEN HERE",` with the token you just copied.
+
+    **Do not remove the quotes, your token should still be surrounded in double quotes**
+5. Save the file and then you're free to close your editor/IDE for now.
+5. Finally, go back to your terminal and make sure you're in the inner `A2/` directory.
+
+    WSL users: `cd ~/home/A2/A2/`
+5. This next command will bring your bot to life:
+
+    `python3.5 -m disco.cli --config config.json`
+
+**If you get an error from the above command, it means your virtual environment isn't active.  
+Activate it by doing `source ~/home/A2/venv/bin/activate` and then run the command in step 10 again.**
+
+***
+You can stop the bot at any time by hitting `ctrl + c` while your terminal is in focus. This keyboard shortcut will generally stop most commands/processes. So if you make changes to your bot and want to restart the bot so the changes are active, you'd hit `ctrl + c` in the terminal, and then you'd run the previous command in step 10 again to start it again.
