@@ -81,7 +81,8 @@ _Note: This will stage all **modified** files and not new files you have yet to 
 
 ### Installing the disco library
 
-**Before doing step 1, make sure you are in the A2/ directory. If you're unsure, execute `cd ~/home/A2/`**
+**Before doing step 1, make sure you are in the A2/ directory.  
+If you're unsure, execute `cd ~/home/A2/`**
 
 1. First you must create your virtual environment:
 
