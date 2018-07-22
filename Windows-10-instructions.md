@@ -32,7 +32,9 @@ Navigate to your fork of the repo and and click the **Clone or download** drop d
 Click the clipboard button to the right of the URL to copy it and run the following command in your WSL terminal:
 `git clone <URL>`
 
-_For example if I were cloning the above link I would run `git clone https://github.com/fiskenslakt/A2.git`_
+_For example if I were cloning the above link I would run:_
+
+`git clone https://github.com/fiskenslakt/A2.git`
 
 ### Setting up the repo
 
