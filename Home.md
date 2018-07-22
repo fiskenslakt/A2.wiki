@@ -1,6 +1,8 @@
 # Welcome to the A2 wiki!
 
-This wiki is still a work in progress.
+**This wiki is still a work in progress.**
+
+_note: This wiki is not intended to be exhaustive, you can always get support in the discord server but be prepared to have to figure out some things on your own._
 
 If you're interested in contributing to this project, please look at the **How to contribute** wiki page.
 
