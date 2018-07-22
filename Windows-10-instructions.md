@@ -38,7 +38,7 @@ _For example if I were cloning the above link I would run:_
 
 ### Setting up the repo
 
-1. Navigate to your cloned repo: `cd A2`
+1. Navigate to your cloned repo: `cd ~/home/A2/`
 1. Add the original repo as your upstream so your fork can continue to be up to date with it:
 
     `git remote add upstream https://github.com/fiskenslakt/A2.git`
