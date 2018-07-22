@@ -55,6 +55,8 @@ Note: The command in step 4 should be repeated often to keep up to date with any
 
 Note: If in step 4 above, there were changes and executing `git status` shows that your local files are ahead of your forked repo, you would also push these changes (even though you yourself didn't make them).
 
+You can do that with: `git push origin master`
+
 When you add, delete, or modify any files, you have to push those local changes to your fork on github. While you should learn how to use `git` on your own from here, this is a brief overview of what you'll be doing:
 
 1. Check if your local files are ahead your fork:
@@ -67,6 +69,9 @@ When you add, delete, or modify any files, you have to push those local changes 
 1. Commit your changes (Please provide a meaningful commit message: [How to write a commit message](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53))
 
     `git commit -m "Your commit message here"`
+1. Push your changes:
+
+    `git push origin master`
 
 Alternatively you can combine steps 2 and 3 with the following command: `git commit -am "Your commit message"`
 
@@ -79,7 +84,7 @@ _Note: This will stage all **modified** files and not new files you have yet to 
 1. First you must create your virtual environment:
 
     `virtualenv venv`
-1. Now active your virtual environment by doing:
+1. Now activate your virtual environment by doing:
 
     `source venv/bin/activate`
 
