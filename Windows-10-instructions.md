@@ -73,7 +73,9 @@ When you add, delete, or modify any files, you have to push those local changes 
 
     `git push origin master`
 
-Alternatively you can combine steps 2 and 3 with the following command: `git commit -am "Your commit message"`
+Alternatively you can combine steps 2 and 3 with the following command:
+
+`git commit -am "Your commit message"`
 
 _Note: This will stage all **modified** files and not new files you have yet to add with `git add <file>`_
 
