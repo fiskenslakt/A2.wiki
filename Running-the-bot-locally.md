@@ -45,6 +45,8 @@ _note: The bot will be offline_
     You may run `ls` to confirm the file was created if you want.
 1. Now open your favorite editor/IDE and open the `config.json` file we just created. Then paste in the following json code:
 
+    __note: If you followed the Windows 10 instructions, the A2/ directory should be in your home folder on your C Drive.__
+
 ***
 
     {
