@@ -18,7 +18,7 @@ note: These instructions are catered to people who are using the WSL, if you did
 
 You can combine all these commands into one command called `a2` by doing the following:
 
-`echo "alias a2='cd ~/home/A2/A2/; source ~/home/A2/venv/bin/activate; python3.5 -m disco.cli --config config.json'" >> ~/.bash_aliases`
+    echo "alias a2='cd ~/home/A2/A2/; source ~/home/A2/venv/bin/activate; python3.5 -m disco.cli --config config.json'" >> ~/.bash_aliases
 
 **Note: The command above is ONE command, copy paste then entire thing.**
 
