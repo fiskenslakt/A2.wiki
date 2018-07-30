@@ -24,7 +24,7 @@ You can combine all these commands into one command called `a2` by doing the fol
 
 After running that last command, you can close your WSL and then open it again and you will now have a command called `a2` that will do everything required to run the bot. Thus you can use this single command to run the bot from now on.
 
-### Example config.json:
+# Example config.json:
 ```
 {
     "token": "YOUR BOT TOKEN HERE",
