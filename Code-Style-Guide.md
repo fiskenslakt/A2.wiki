@@ -1,5 +1,3 @@
-# Code Style Guide
-
 ## PEP8 Python Code Style Guidelines
 
 * Your should follow [PEP8](https://www.python.org/dev/peps/pep-0008/), however use your own discretion if following it makes your code ugly, especially when breaking up lines.
