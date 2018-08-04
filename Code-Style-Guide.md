@@ -12,17 +12,6 @@ Although practicality beats purity.*"
 PEP8 should be followed closely, but not to your detriment.
 
 
-## Commit message conventions
-
-Specify the area you're working on and then add a brief subject/summary.
-
-Examples:
-
-`choose: fix typos in docstring`
-
-`core: add reload command`
-
-
 ## Docstrings
 
 Method defining the main command must have a descriptive docstring. This doscstring will be used in the `help` plugin. 
