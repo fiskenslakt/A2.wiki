@@ -66,7 +66,7 @@ When you add, delete, or modify any files, you have to push those local changes 
 
     `git add <file>` or `git add .` (to add everything)
 
-1. Commit your changes (Please provide a meaningful commit message: [How to write a commit message](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53))
+1. Commit your changes (Please read [Commit Message Conventions](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53) wiki page.)
 
     `git commit -m "Your commit message here"`
 1. Push your changes:
