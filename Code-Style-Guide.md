@@ -1,6 +1,6 @@
 ## PEP8 Python Code Style Guidelines
 
-* Your should follow [PEP8](https://www.python.org/dev/peps/pep-0008/), however use your own discretion if following it makes your code ugly, especially when breaking up lines.
+* You should follow [PEP8](https://www.python.org/dev/peps/pep-0008/), however use your own discretion if following it makes your code ugly, especially when breaking up lines.
 * You can use [this](http://pep8online.com/) online tool to check your code against PEP8 requirements. 
 * You can also use [pycodestyle](https://github.com/PyCQA/pydocstyle) linter to have real time feedback in your editor. 
 
