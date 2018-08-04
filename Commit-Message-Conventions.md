@@ -10,7 +10,7 @@ No line may exceed 72 characters! Read
 [this](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 for general conventions.
 
-### Subject line
+## Subject line
 
 The first line is the subject line. It contains a concise description of the
 change. This should ideally be 50 characters or less.
@@ -20,7 +20,7 @@ Examples:
 
 > core: add reload command
 
-#### Area
+### Area
 
 * one or two words which describe the location or scope of the change
 * not limited to a concrete area
@@ -30,7 +30,7 @@ Examples:
     * if applicable, capitalise the same way as the thing to which it
     refers e.g. module all lowercase, class upper camel case, etc.
 
-#### Subject
+### Subject
 
 * use the imperative, present tense
     * the commit message describes what will happen if that commit is applied
@@ -38,14 +38,14 @@ Examples:
 * do not capitalise the first letter
 * no full stop (period) at the end
 
-### Body
+## Body
 
 * optional section
 * use imperative, present tense
 * describes contrasts with previous behaviour
 * describes motivations for the change
 
-###  Footer
+##  Footer
 
 * [reference](https://help.github.com/articles/closing-issues-using-keywords/)
 any issues the commit closes here
